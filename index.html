@@ -1,0 +1,91 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Real-Time Currency Converter</title>
+
+  <!-- link to external css -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Currency Converter</h1>
+      <p>Convert between real-time exchange rates</p>
+    </header>
+
+    <div class="main-content">
+      <div class="converter-box">
+        <div class="api-status" id="api-status">
+          <span style="color:#FF9800;">●</span> Real API status
+        </div>
+
+        <div class="amount-box">
+          <div class="input-group">
+            <label for="amount">Amount</label>
+            <input type="number" id="amount" placeholder="Enter amount" value="1" min="0" />
+          </div>
+        </div>
+
+        <div class="currency-selectors">
+          <div class="input-group">
+            <label for="from-currency">From</label>
+            <select id="from-currency">
+              <option value="USD">USD - US Dollar</option>
+              <option value="EUR">EUR - Euro</option>
+              <option value="GBP">GBP - British Pound</option>
+              <option value="JPY">JPY - Japanese Yen</option>
+              <option value="CAD">CAD - Canadian Dollar</option>
+              <option value="AUD">AUD - Australian Dollar</option>
+              <option value="CHF">CHF - Swiss Franc</option>
+              <option value="CNY">CNY - Chinese Yuan</option>
+              <option value="INR">INR - Indian Rupee</option>
+            </select>
+          </div>
+
+          <button class="swap-btn" id="swap-btn">⇄</button>
+
+          <div class="input-group">
+            <label for="to-currency">To</label>
+            <select id="to-currency">
+              <option value="EUR">EUR - Euro</option>
+              <option value="USD">USD - US Dollar</option>
+              <option value="GBP">GBP - British Pound</option>
+              <option value="JPY">JPY - Japanese Yen</option>
+              <option value="CAD">CAD - Canadian Dollar</option>
+              <option value="AUD">AUD - Australian Dollar</option>
+              <option value="CHF">CHF - Swiss Franc</option>
+              <option value="CNY">CNY - Chinese Yuan</option>
+              <option value="INR">INR - Indian Rupee</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="loading" id="loading">
+          <div class="spinner"></div>
+          <p>Fetching exchange rates...</p>
+        </div>
+
+        <div class="error-message" id="error-message"></div>
+
+        <div class="result-box" id="result-box" style="display:none;">
+          <h3>Conversion Result</h3>
+          <div class="conversion-rate" id="conversion-rate"></div>
+          <div id="conversion-result"></div>
+          <div class="last-updated" id="last-updated"></div>
+        </div>
+
+        <button class="convert-btn" id="convert-btn">Convert Currency</button>
+      </div>
+    </div>
+
+    <footer>
+      <p>Currency Converter &copy; | connect to real API</p>
+    </footer>
+  </div>
+
+  <!-- link to external javascript -->
+  <script src="script.js"></script>
+</body>
+</html>
